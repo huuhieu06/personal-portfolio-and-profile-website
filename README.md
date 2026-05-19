@@ -1,4 +1,4 @@
-## 🏷 Personal Website Project
+## 🏷 Mô tả Website Project
 - Giới thiệu:
   Personal Web Profile được xây dựng với mục tiêu là nơi lưu trữ thông tin và trưng bày các dự án kỹ thuật, kỹ năng lập trình.
 - Link website: https://huuhieu06.github.io/web-profile
