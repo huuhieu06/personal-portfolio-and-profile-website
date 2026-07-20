@@ -1,17 +1,17 @@
-## 🏷 Mô tả Website Project
-- Giới thiệu:
-  Personal Web Profile được xây dựng với mục tiêu là nơi lưu trữ thông tin và trưng bày các dự án kỹ thuật, kỹ năng lập trình.
-- Link website: https://huuhieu06.github.io/web-profile
+## 🏷 Project Description
+- Introduction:
+  Personal Web Profile is built with the goal of storing information and showcasing technical projects and programming skills.
+- Website link: https://huuhieu06.github.io/web-profile
 
- ## ✨ Tính năng chính / Key Features
+ ## ✨ Key Features
 
-| Tính năng | Mô tả |
+| Features | Description |
 | :--- | :--- |
-|  **Portfolio** | Trưng bày các dự án, chứng chỉ và quá trình học vấn. |
-| **Photobooth** | Hỗ trợ chụp ảnh và tải xuống trực tiếp trên website. |
-|  **Contact Form** | Gửi phản hồi và thông tin liên hệ trực tiếp qua website. |
+| **Portfolio** | Showcase your projects, certificates, and educational background. |
+| **Photobooth** | Allows you to take photos and download them directly from the website. |
+| **Contact Form** | Send feedback and contact information directly through the website. |
   
-## 📂 Cấu trúc dự án / Project Structure
+## 📂 Project Structure
 
 ```text
 web-profile/
