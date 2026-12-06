@@ -1,4 +1,4 @@
-# Hồ sơ cá nhân - Trần Hữu Hiếu
+# Blog cá nhân 
 ## Tính năng
 - Trang chủ giới thiệu cá nhân và bộ sưu tập ảnh.
 - Các trang riêng cho học vấn, chứng chỉ, dự án và thông tin liên hệ.
